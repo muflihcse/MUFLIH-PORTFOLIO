@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed Muflih | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome for Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://kit.fontawesome.com/a2e0e6c7d6.js" crossorigin="anonymous"></script>
+  <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "m0KDpeTm3K2I5BFu6",
+      });
+   })();
+</script>
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <h1 class="logo">Muflih</h1>
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-btns">
+      <button id="theme-toggle" onclick="toggleTheme()"><i class="fas fa-moon"></i></button>
+      <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </div>
+  </header>
+
+  <!-- ===== HOME ===== -->
+  <section id="home" class="home">
+    <div class="home-text">
+      <h2>Hello, I'm <span>Mohammed Muflih</span></h2>
+      <p>Crafting code and creativity into seamless web experiences...</p>
+
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/mohammed-muflih-990087277?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/muflihcse" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com/mufli.h_?igsh=MWp0aHFoNXVmYjJucQ%3D%3D&utm_source=qr" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/917560909225" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <div class="home-img">
+      <img src="/muflih.jpg" alt="Profile" />
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-container">
+      <div class="about-img">
+        <img src="/amout.jpg" alt="About" />
+      </div>
+      <div class="about-text">
+        <p>
+          As a <b>BE Computer Science and Engineering</b> graduate with a passion for web development and creating innovative digital solutions, I love combining technical skills with creativity to build user-friendly, impactful websites. I’m driven by continuous learning and a desire to contribute fresh ideas that make a real difference in the tech world.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-box">
+        <img src="/html.jpg" alt="HTML" />
+        <p>HTML</p>
+      </div>
+      <div class="skill-box">
+        <img src="/css.jpg" alt="CSS" />
+        <p>CSS</p>
+      </div>
+      <div class="skill-box">
+        <img src="/js.jpg" alt="JavaScript" />
+        <p>JavaScript</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects-grid">
+      <div class="project-box">
+        <img src="/w3.jpg" alt="Project 1" />
+        <div class="project-info">
+          <h3>W3 SCHOOL</h3>
+          <p>Navigation bar of 'W3School' by using HTML & CSS.</p>
+          
+        </div>
+      </div>
+
+      <div class="project-box">
+        <img src="/trivago.jpg" alt="Project 2" />
+        <div class="project-info">
+          <h3>TRIVAGO </h3>
+          <p>A Clone webpage of 'Trivago' using HTML & CSS.</p>
+          
+        </div>
+      </div>
+      <div class="project-box">
+        <img src="/port.jpg" alt="Project 3" />
+        <div class="project-info">
+          <h3>PORTFOLIO </h3>
+          <p>A Personal portfolio using HTML,CSS & JS.</p>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact">
+  <h2 class="section-title">Contact Me</h2>
+  <p class="contact-text">Feel free to reach out by filling the form below </p>
+
+  <form class="contact-form" onsubmit="sendMail(); return false;">
+  <div class="form-group">
+    <input type="text" id="name" name="name" placeholder="Your Name" required />
+  </div>
+  <div class="form-group">
+    <input type="email" id="email" name="email" placeholder="Your Email" required />
+  </div>
+  <div class="form-group">
+    <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+  </div>
+  <button type="submit" class="btn">Send Message</button>
+</form>
+</section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© 2025 Mohammed Muflih | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
